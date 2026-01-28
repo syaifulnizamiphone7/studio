@@ -133,7 +133,7 @@
 		"shell-quote": "^1.8.1",
 		"strip-ansi": "^7.1.0",
 		"sudo-prompt": "^9.2.1",
-		"tar": "^7.4.0",
+		"tar": "^7.5.7",
 		"unzipper": "0.10.11",
 		"url-loader": "^4.1.1",
 		"wpcom": "^5.4.2",
